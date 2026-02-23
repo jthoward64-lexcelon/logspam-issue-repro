@@ -1,0 +1,6 @@
+BasedOnStyle: LLVM
+ColumnLimit: 160
+KeepEmptyLines:
+  AtEndOfFile: false
+  AtStartOfBlock: false
+  AtStartOfFile: false

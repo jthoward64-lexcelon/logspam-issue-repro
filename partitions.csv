@@ -1,0 +1,10 @@
+# Name,           Type,            SubType,     Offset,    Size,       Flags
+bootloader,       bootloader,      primary,     N/A,       N/A,
+partition_table,  partition_table, primary,     N/A,       N/A,
+bootloader_ota,   bootloader,      ota,         ,          N/A,
+nvs_key,          data,            nvs_keys,    ,          4K,     readonly
+ota_data,         data,            ota,         ,          8K,
+files,            data,            littlefs,    ,          152K,
+nvs,              data,            nvs,         ,          152K,
+app0,             app,             ota_0,       ,          1856K,
+app1,             app,             ota_1,       ,          1856K,

@@ -1,0 +1,6 @@
+# Set compilation db to build/compile_commands.json
+CompileFlags:
+  CompilationDatabase: build
+  Remove: [ "-fno-shrink-wrap",
+  "-fstrict-volatile-bitfields",
+  "-fno-tree-switch-conversion" ]

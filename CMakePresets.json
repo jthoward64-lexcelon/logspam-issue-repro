@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "default",
+      "binaryDir": "build/default",
+      "cacheVariables": {
+        "IDF_TOOLCHAIN": "clang",
+        "SDKCONFIG": "./build/default/sdkconfig"
+      },
+      "generator": "Ninja"
+    }
+  ]
+}
